@@ -1,0 +1,12 @@
+{
+  "parts": [
+    {
+      "file": "/Users/indhra/Documents/Codex/2026-12-05/new-chat-2/cleanup-audit/remaining-prepared-backups/agent-hunter/agent-hunter-mac-backup-2026-12-05.tar.gz.part001",
+      "name": "agent-hunter-mac-backup-2026-12-05.tar.gz.part001",
+      "bytes": 716957,
+      "sha256": "9b6e24e9c2ee733b03c2ac84168837a3b81461b0242a7f18d6a3698cfef4decb"
+    }
+  ],
+  "archive_sha256": "9b6e24e9c2ee733b03c2ac84168837a3b81461b0242a7f18d6a3698cfef4decb",
+  "archive_bytes": 716957
+}
